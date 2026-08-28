@@ -37,11 +37,11 @@ function send_otp_email($to_email, $otp_code) {
         $mail->isSMTP();
         $mail->Host       = 'smtp.gmail.com';
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'ad9m1n.13591@gmail.com';
-        $mail->Password   = 'tmgc toef erdz eoen';
+        $mail->Username   = 'Your gmail';
+        $mail->Password   = 'app password';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port       = 465;
-        $mail->setFrom('ad9m1n.13591@gmail.com', 'EDU Verification');
+        $mail->setFrom('your gmail', 'EDU Verification');
         $mail->addAddress($to_email);
         $mail->Subject = 'OTP Verification Code';
         $mail->Body = "Your verification code is: $otp_code";
